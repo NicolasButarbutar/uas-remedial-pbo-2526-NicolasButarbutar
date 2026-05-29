@@ -16,7 +16,7 @@ import java.util.Scanner;
  * Nim: 12S24038
  */
 
-public class App {
+public class App  {
     // TAMBAHKAN BLOK STATIC INI DI SINI
     static {
         // Membungkam JBoss Logging yang digunakan Hibernate
